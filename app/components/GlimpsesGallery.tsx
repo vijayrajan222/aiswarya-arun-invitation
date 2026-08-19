@@ -4,24 +4,32 @@ import React, { useEffect } from 'react';
 
 export default function GlimpsesGallery() {
   useEffect(() => {
-    // Automatically pause background music when YouTube video starts playing
+    // Automatically pause background music when YouTube video plays, and resume when video pauses/ends
     const handleWindowMessage = (event: MessageEvent) => {
       if (typeof event.data === 'string') {
         try {
           const payload = JSON.parse(event.data);
-          // playerState 1 indicates YouTube video is PLAYING
-          if (
-            payload.event === 'infoDelivery' &&
-            payload.info &&
-            (payload.info.playerState === 1 || payload.info.playerState === 3)
-          ) {
+          if (payload.event === 'infoDelivery' && payload.info && payload.info.playerState !== undefined) {
+            const playerState = payload.info.playerState;
             const bgAudio = document.querySelector('audio') as HTMLAudioElement;
-            if (bgAudio && !bgAudio.paused) {
-              bgAudio.pause();
+
+            if (!bgAudio) return;
+
+            // playerState 1 = PLAYING, 3 = BUFFERING
+            if (playerState === 1 || playerState === 3) {
+              if (!bgAudio.paused) {
+                bgAudio.pause();
+              }
+            }
+            // playerState 2 = PAUSED, 0 = ENDED
+            else if (playerState === 2 || playerState === 0) {
+              if (bgAudio.paused) {
+                bgAudio.play().catch((err) => console.log('Background audio resume prevented:', err));
+              }
             }
           }
         } catch {
-          // ignore non-JSON window messages
+          // ignore non-JSON messages
         }
       }
     };
