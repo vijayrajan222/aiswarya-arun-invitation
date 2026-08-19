@@ -546,8 +546,16 @@ body.scroll-locked {
 .inv-groom {
   font-family: 'Pinyon Script', 'Parisienne', 'Great Vibes', cursive !important; font-weight: 500; font-size: clamp(2.8rem, 6vw, 3.8rem) !important; color: var(--blue-royal); margin: 4px 0 14px;
 }
-.inv-son {
-  font-family: var(--font-serif); font-style: italic; font-size: 0.95rem; color: var(--text-mid); margin-bottom: 16px; line-height: 1.7;
+.inv-daughter,
+.inv-son,
+.person-parents,
+.sharing-text {
+  font-family: var(--font-serif) !important;
+  font-style: italic !important;
+  font-size: 1.05rem !important;
+  color: var(--text-mid) !important;
+  line-height: 1.8 !important;
+  margin-bottom: 12px !important;
 }
 
 /* Bride & Groom Cards */
@@ -601,7 +609,6 @@ body.scroll-locked {
 .person-name { font-family: 'Pinyon Script', 'Parisienne', cursive !important; font-weight: 600; font-size: 2.5rem !important; color: var(--blue-deep); margin-bottom: 4px; }
 .person-role { font-family: var(--font-caps); font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 12px; }
 .person-divider { width: 40px; height: 1px; background: var(--gold); margin: 12px auto; }
-.person-parents { font-family: var(--font-serif); font-style: italic; color: var(--text-mid); font-size: 0.95rem; margin-bottom: 6px; line-height: 1.6; }
 .person-address { font-family: var(--font-serif); font-style: italic; font-size: 0.88rem; color: var(--text-mid); line-height: 1.7; }
 
 /* Event Details Section */

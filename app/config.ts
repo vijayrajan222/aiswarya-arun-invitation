@@ -11,7 +11,7 @@ export const weddingConfig = {
   brideName: "Aiswarya",
   brideFullName: "Aiswarya S",
   brideRole: "The Bride",
-  brideParents: "d/o Satheesh Kumar and Smt Geetha Kumari",
+  brideParents: "d/o Satheesh Kumar and Geetha Kumari",
   brideGrandparents: "",
   brideAddress: "",
   bridePhotoUrl: "/bride-profile.jpg",
@@ -40,12 +40,8 @@ export const weddingConfig = {
   // Custom Background Audio Track (Mangalyam Official Audio)
   backgroundMusicUrl: "/mangalyam.webm",
 
-  // Photos & Media
+  // Photos
   heroBgPhotoUrl: "/glimpse-1.jpg",
-  galleryMedia: [
-    { id: 1, type: "video", url: "/mangalyam.webm", title: "Mangalyam Special Video" },
-    { id: 2, type: "image", url: "/glimpse-2.jpg", alt: "Pre-Engagement Moment" },
-  ],
   galleryPhotos: [
     { id: 1, url: "/glimpse-2.jpg", alt: "Pre-Engagement Moment" },
   ],
