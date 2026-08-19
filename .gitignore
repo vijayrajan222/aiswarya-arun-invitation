@@ -1,0 +1,19 @@
+# Next.js build output
+.next/
+out/
+build/
+dist/
+
+# Node modules
+node_modules/
+
+# Local env files
+.env*.local
+.env
+
+# Large raw photos directory (not needed for production web build)
+photos/
+
+# OS files
+.DS_Store
+Thumbs.db
