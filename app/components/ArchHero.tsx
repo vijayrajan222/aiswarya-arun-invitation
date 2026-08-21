@@ -11,7 +11,6 @@ interface ArchHeroProps {
 
 export default function ArchHero({ isOpen, onOpen }: ArchHeroProps) {
   const handleOpenArch = () => {
-    // Trigger confetti burst
     confetti({
       particleCount: 130,
       spread: 90,
@@ -19,9 +18,7 @@ export default function ArchHero({ isOpen, onOpen }: ArchHeroProps) {
       colors: ['#D4AF37', '#c9a227', '#f3f8f9', '#11526d'],
     });
 
-    // Start background music (Mangalyam)
     window.dispatchEvent(new Event('play-music'));
-
     onOpen();
   };
 
@@ -31,7 +28,7 @@ export default function ArchHero({ isOpen, onOpen }: ArchHeroProps) {
       <div className="absolute inset-0 z-0">
         <img
           src={weddingConfig.heroBgPhotoUrl}
-          alt="Aiswarya & Arun"
+          alt="Arun & Aiswarya"
           className="w-full h-full object-cover opacity-90 transition-all duration-1000"
         />
         {/* Subtle Vignette Gradient */}
@@ -121,11 +118,11 @@ export default function ArchHero({ isOpen, onOpen }: ArchHeroProps) {
           <span />
         </div>
 
-        {/* Couple Names (Centered with Pinyon Script Font) */}
+        {/* Couple Names (Groom First: Arun & Aiswarya) */}
         <h1 className="hero-names">
-          <span className="bride-name">{weddingConfig.brideName}</span>
-          <span className="ampersand">&amp;</span>
           <span className="groom-name">{weddingConfig.groomName}</span>
+          <span className="ampersand">&amp;</span>
+          <span className="bride-name">{weddingConfig.brideName}</span>
         </h1>
 
         {/* Subtitle in Italic Serif Font */}

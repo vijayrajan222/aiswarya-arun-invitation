@@ -1,21 +1,13 @@
-// Configuration for Aiswarya & Arun Engagement Invitation
+// Configuration for Arun & Aiswarya Engagement Invitation
 
 export const weddingConfig = {
   // Metadata
-  title: "Aiswarya & Arun – Engagement Invitation",
-  description: "You are cordially invited to the Engagement Ceremony of Aiswarya S and Arun Raj D S",
+  title: "Arun & Aiswarya – Engagement Invitation",
+  description: "You are cordially invited to the Engagement Ceremony of Arun Raj D S and Aiswarya S",
   coupleInitials: "A & A",
   eventType: "Engagement Ceremony",
 
-  // Couple Details
-  brideName: "Aiswarya",
-  brideFullName: "Aiswarya S",
-  brideRole: "The Bride",
-  brideParents: "d/o Satheesh Kumar and Geetha Kumari",
-  brideGrandparents: "",
-  brideAddress: "",
-  bridePhotoUrl: "/bride-profile.jpg",
-
+  // Couple Details (Groom First, Bride Second)
   groomName: "Arun",
   groomFullName: "Arun Raj D S",
   groomRole: "The Groom",
@@ -23,6 +15,14 @@ export const weddingConfig = {
   groomGrandparents: "",
   groomAddress: "",
   groomPhotoUrl: "/groom-profile.png",
+
+  brideName: "Aiswarya",
+  brideFullName: "Aiswarya S",
+  brideRole: "The Bride",
+  brideParents: "d/o Satheesh Kumar and Geetha Kumari",
+  brideGrandparents: "",
+  brideAddress: "",
+  bridePhotoUrl: "/bride-profile.jpg",
 
   // Date & Time
   weddingDateISO: "2026-08-30T10:30:00+05:30",
@@ -37,7 +37,7 @@ export const weddingConfig = {
   venueSub: "1272, Bharanikkavu, Madannada, Kollam, Kerala 691016",
   googleMapsUrl: "https://www.google.com/maps/dir/?api=1&destination=S.N.D.P.+Hall,+Bharanikkavu,+Madannada,+Kollam,+Kerala+691016",
 
-  // Custom Background Audio Track (Mangalyam Official Audio)
+  // Custom Background Audio Track
   backgroundMusicUrl: "/mangalyam.webm",
 
   // Photos
